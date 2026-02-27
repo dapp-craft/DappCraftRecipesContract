@@ -26,7 +26,7 @@
     "super-web3-provider": "0.0.21",
     "superblocks-cli": "0.0.4",
     "trezor-wallet-provider": "github:polyswarm/trezor-wallet-provider",
-    "truffle": "^5.1.27",
+    "truffle": "^5.11.5",
     "truffle-flattener": "latest",
     "truffle-hdwallet-provider": "latest",
     "truffle-plugin-verify": "^0.3.11"
